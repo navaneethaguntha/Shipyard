@@ -1,0 +1,31 @@
+1:"/Shipyard/_next/static/chunks/3m1ey3ae31zl2.js"
+2:"LoadingBoundaryProvider"
+3:I[39756,["$1"],"$2"]
+4:"$Sreact.fragment"
+5:"/Shipyard/_next/static/chunks/04yys3by3mrhx.js"
+6:I[22016,["$1","$5"],""]
+7:I[39756,["$1"],"default"]
+8:"/Shipyard/_next/static/chunks/0-6-5mlgr0y85.js"
+9:I[8821,["$1","$8"],"default"]
+a:I[37457,["$1"],"default"]
+10:I[97367,["$1"],"OutletBoundary"]
+11:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[97367,["$1"],"$13"]
+16:"MetadataBoundary"
+17:I[97367,["$1"],"$16"]
+19:I[68027,["$1"],"default",1]
+:HL["/Shipyard/_next/static/chunks/271u5nijs77rp.css","style"]
+:HL["/Shipyard/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+c:X
+e:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$4","c",{"children":["$Lf",[["$","script","script-0",{"src":"/Shipyard/_next/static/chunks/04yys3by3mrhx.js","async":true,"nonce":"$undefined"}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":false,"v":null}}]]
+d:[["children",{"s":{"n":"id","t":"d","k":"pulse-buds","s":[]},"h":512,"d":{"r":["$","$4","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$c"},"c":"$Qe"}]]
+b:[["children",{"s":"products","h":512,"d":{"r":["$","$4","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$c"},"c":"$Qd"}]]
+0:{"P":null,"c":["","products","pulse-buds",""],"q":"","i":false,"t":{"t":{"s":"","h":532,"d":{"r":["$","$L3",null,{"loading":[["$","p","l",{"className":"status","children":"Loading ShipYard…"}],[],null],"children":["$","$4","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/Shipyard/_next/static/chunks/271u5nijs77rp.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/Shipyard/_next/static/chunks/3m1ey3ae31zl2.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"_0D_jrq_className","children":["$","body",null,{"children":[["$","nav",null,{"className":"nav","children":["$","div",null,{"className":"nav-inner","children":["$","$L6",null,{"href":"/","className":"nav-brand","children":"⚓ ShipYard"}]}]}],["$","$L7",null,{"parallelRouterKey":"children","error":"$9","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/Shipyard/_next/static/chunks/0-6-5mlgr0y85.js","async":true,"nonce":"$undefined"}]],"template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"container","children":["$","div",null,{"className":"notfound","children":[["$","h1",null,{"className":"notfound-title","children":"Product not found"}],["$","p",null,{"className":"notfound-sub","children":"We could not find that item."}],["$","$L6",null,{"href":"/","className":"back-link","children":"← Back to catalog"}]]}]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}]}]]}]}],"p":false,"v":null},"c":"$Qb"},"h":{"r":["$","$4","h",{"children":[null,["$","$L14",null,{"children":"$L15"}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":"$L18"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$19",[["$","link","0",{"rel":"stylesheet","href":"/Shipyard/_next/static/chunks/271u5nijs77rp.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"vJVI3QDBqBoz53sSzbWv2"}
+1a:I[5500,["$1","$5"],"Image"]
+c:C
+f:["$","main",null,{"className":"detail","children":[["$","$L6",null,{"href":"/","className":"back-link","children":"← Back to products"}],["$","div",null,{"className":"detail-hero","children":[["$","div",null,{"className":"detail-art","style":{"backgroundColor":"#a06cff"},"children":["$","$L1a",null,{"src":"/Shipyard/products/pulsebuds.jpg","alt":"Pulse Buds","width":720,"height":540,"priority":true}]}],["$","div",null,{"className":"detail-info","children":[["$","p",null,{"className":"detail-category","children":"AUDIO"}],["$","h1",null,{"children":"Pulse Buds"}],["$","p",null,{"className":"detail-tagline","children":"Wireless earbuds with deep, clean bass."}],["$","p",null,{"className":"detail-price","children":["$$",89]}],["$","p",null,{"className":"detail-desc","children":"Compact earbuds with active noise cancellation and an eight-hour battery."}],["$","ul",null,{"children":[["$","li","Active noise cancel",{"children":"Active noise cancel"}],["$","li","8h battery",{"children":"8h battery"}],["$","li","USB-C case",{"children":"USB-C case"}],["$","li","IPX4 sweatproof",{"children":"IPX4 sweatproof"}]]}]]}]]}]]}]
+15:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1b:I[27201,["$1"],"IconMark"]
+12:null
+18:[["$","title","0",{"children":"ShipYard"}],["$","meta","1",{"name":"description","content":"Gear for people who build, run, and explore."}],["$","link","2",{"rel":"icon","href":"/Shipyard/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L1b","3",{}]]
