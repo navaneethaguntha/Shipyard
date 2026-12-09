@@ -1,0 +1,31 @@
+1:"/Shipyard/_next/static/chunks/3m1ey3ae31zl2.js"
+2:"LoadingBoundaryProvider"
+3:I[39756,["$1"],"$2"]
+4:"$Sreact.fragment"
+5:I[22016,["$1"],""]
+6:I[39756,["$1"],"default"]
+7:"/Shipyard/_next/static/chunks/0-6-5mlgr0y85.js"
+8:I[8821,["$1","$7"],"default"]
+9:I[37457,["$1"],"default"]
+10:I[97367,["$1"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$1"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$1"],"$16"]
+18:I[27201,["$1"],"IconMark"]
+:HL["/Shipyard/_next/static/chunks/271u5nijs77rp.css","style"]
+b:X
+e:X
+e:C
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$4","c",{"children":[["$","main",null,{"className":"container","children":["$","div",null,{"className":"notfound","children":[["$","h1",null,{"className":"notfound-title","children":"Product not found"}],["$","p",null,{"className":"notfound-sub","children":"We could not find that item."}],["$","$L5",null,{"href":"/","className":"back-link","children":"← Back to catalog"}]]}]}],null,["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$b"}}]]
+c:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$4","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":84,"d":{"r":["$","$L3",null,{"loading":[["$","p","l",{"className":"status","children":"Loading ShipYard…"}],[],null],"children":["$","$4","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/Shipyard/_next/static/chunks/271u5nijs77rp.css","precedence":"next"}],["$","script","script-0",{"src":"/Shipyard/_next/static/chunks/3m1ey3ae31zl2.js","async":true}]],["$","html",null,{"lang":"en","className":"_0D_jrq_className","children":["$","body",null,{"children":[["$","nav",null,{"className":"nav","children":["$","div",null,{"className":"nav-inner","children":["$","$L5",null,{"href":"/","className":"nav-brand","children":"⚓ ShipYard"}]}]}],["$","$L6",null,{"parallelRouterKey":"children","error":"$8","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/Shipyard/_next/static/chunks/0-6-5mlgr0y85.js","async":true}]],"template":["$","$L9",null,{}],"notFound":[["$","main",null,{"className":"container","children":["$","div",null,{"className":"notfound","children":[["$","h1",null,{"className":"notfound-title","children":"Product not found"}],["$","p",null,{"className":"notfound-sub","children":"We could not find that item."}],["$","$L5",null,{"href":"/","className":"back-link","children":"← Back to catalog"}]]}]}],[]]}]]}]}]]}]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$4","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"ShipYard"}],["$","meta","1",{"name":"description","content":"Gear for people who build, run, and explore."}],["$","link","2",{"rel":"icon","href":"/Shipyard/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L18","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@19","v":null,"s":"$b"}},"u":"$@1a","b":"vJVI3QDBqBoz53sSzbWv2"}
+12:null
+b:300
+1a:true
+b:C
+d:"$undefined"
+a:"$undefined"
+19:"$undefined"
+13:"$undefined"
