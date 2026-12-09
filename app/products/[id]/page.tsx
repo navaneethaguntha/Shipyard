@@ -2,6 +2,27 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getProduct, products } from "../../data/products";
+import type { Metadata } from "next";
+import dynamic from "next/dynamic";
+
+
+const Reviews = dynamic(() => import("./Reviews"), {
+  loading: () => <p>Loading reviews…</p>,
+});
+
+export function generateMetadata({
+  params,
+}: {
+  params: { id: string };
+}): Metadata {
+  const product = getProduct(params.id);
+  if (!product) return { title: "Product not found | ShipYard" };
+
+  return {
+    title: `${product.name} | ShipYard`,
+    description: product.tagline,
+  };
+}
 
 // Pre-build one static page per product at build time.
 export function generateStaticParams() {
@@ -37,8 +58,10 @@ export default function ProductPage({ params }: { params: { id: string } }) {
               <li key={spec}>{spec}</li>
             ))}
           </ul>
+          
         </div>
       </article>
+      <Reviews productName={product.name} />
     </main>
   );
 }
